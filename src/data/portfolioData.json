@@ -1,0 +1,190 @@
+{
+  "name": "Mafizul Khan",
+  "title": "Electronics & Communication Engineer | Embedded Systems & IoT.",
+  "roles": [
+    "Electronics & Communication Engineering Student",
+    "Embedded Systems Developer",
+    "IoT Solutions Designer",
+    "Machine Learning Hobbyist"
+  ],
+  "oneLiner": "Electronics & Communication Engineer | Embedded Systems & IoT",
+  "bio": "I am an Electronics and Communication Engineering undergraduate with hands-on experience in Embedded Systems, IoT, and Machine Learning. I am proficient in C, C++, Python, microcontroller development (ESP32, ESP8266, Arduino), and PCB layout design. Strong analytical and problem-solving skills with practical experience gained through internships at Oil India Limited and Tool Room & Training Centre (MSME).",
+  "email": "mafizulk12@gmail.com",
+  "phone": "+91-6002286987",
+  "location": "Barpeta, India",
+  "github": "https://github.com/mafizulkhan",
+  "linkedin": "https://linkedin.com/in/mafizul-khan",
+  "resumeUrl": "/assets/resume.pdf?t=1785859674926",
+  "projects": [
+    {
+      "id": "solar-panel-dust-detection",
+      "title": "Solar Panel Dust Detection System",
+      "category": "AI-ML",
+      "description": "Developed an intelligent monitoring system using ESP32-CAM and environmental sensors to detect dust accumulation on solar panels through image processing and sensor fusion.",
+      "image": "/assets/projects/gesture-recognition.png",
+      "github": "https://github.com/mafizulkhan/solar-panel-dust-detection",
+      "tags": [
+        "ESP32-CAM",
+        "OpenCV",
+        "Python",
+        "Sensor Fusion",
+        "Image Processing"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rfid-attendance-esp8266",
+      "title": "RFID Attendance System",
+      "category": "IoT",
+      "description": "Designed and implemented an IoT-enabled RFID attendance system using ESP8266 microcontrollers for automated, secure, and real-time attendance tracking.",
+      "image": "/assets/projects/rfid-attendance.png",
+      "github": "https://github.com/mafizulkhan/rfid-attendance-esp8266",
+      "tags": [
+        "ESP8266",
+        "RFID MFRC522",
+        "Arduino Uno",
+        "IoT Core"
+      ],
+      "featured": true
+    },
+    {
+      "id": "network-redundancy-system",
+      "title": "Integrated Network Redundancy System (INRS)",
+      "category": "Embedded",
+      "description": "Developed a backup communication system to ensure uninterrupted network connectivity and telemetry during optical fiber network failures.",
+      "image": "/assets/projects/smart-grid.png",
+      "github": "https://github.com/mafizulkhan/network-redundancy-system",
+      "tags": [
+        "Embedded Systems",
+        "Network Redundancy",
+        "Backup Comms"
+      ],
+      "featured": true
+    },
+    {
+      "id": "resistive-sensor-design",
+      "title": "Design of Resistive Salinity Sensor",
+      "category": "Embedded",
+      "description": "Developed a custom resistive salinity sensor using graphite electrodes and evaluated its performance through precise laboratory calibration experiments.",
+      "image": "/assets/projects/lorawan-telemetry.png",
+      "github": "https://github.com/mafizulkhan/resistive-salinity-sensor",
+      "tags": [
+        "Sensor Design",
+        "Graphite Electrodes",
+        "Calibration",
+        "Analog Electronics"
+      ],
+      "featured": true
+    },
+    {
+      "id": "movie-recommendation-ml",
+      "title": "Movie Recommendation Engine",
+      "category": "AI-ML",
+      "description": "Developed a recommendation engine to provide personalized movie suggestions using content-based and collaborative filtering machine learning algorithms.",
+      "image": "/assets/projects/iot-dashboard.png",
+      "github": "https://github.com/mafizulkhan/movie-recommendation-ml",
+      "tags": [
+        "Python",
+        "Scikit-learn",
+        "Pandas",
+        "NumPy",
+        "ML Algorithms"
+      ],
+      "featured": true
+    }
+  ],
+  "experience": [
+    {
+      "id": "oil-india-intern",
+      "company": "Oil India Limited",
+      "role": "Industrial Automation Intern",
+      "dates": "July 2025",
+      "outcomes": [
+        "Gained practical exposure to industrial automation, instrumentation systems, and energy sector operations.",
+        "Contributed to the development of a backup communication system to ensure uninterrupted communication during optical fiber network failures."
+      ]
+    },
+    {
+      "id": "msme-intern",
+      "company": "Tool Room and Training Centre (MSME), Guwahati",
+      "role": "Python & Machine Learning Intern",
+      "dates": "June 2024 - July 2024",
+      "outcomes": [
+        "Acquired practical knowledge of Python programming, data analysis, and machine learning using libraries such as Pandas, NumPy, Scikit-learn, and Matplotlib.",
+        "Developed and evaluated machine learning models for predictive analysis and real-world applications."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "title": "Programming Languages",
+      "skills": [
+        "C",
+        "C++",
+        "Python"
+      ]
+    },
+    {
+      "title": "Python Libraries",
+      "skills": [
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "Seaborn",
+        "Matplotlib",
+        "OpenCV"
+      ]
+    },
+    {
+      "title": "Technologies & Tools",
+      "skills": [
+        "ESP8266/ESP32",
+        "Raspberry Pi",
+        "Arduino",
+        "RFID",
+        "MATLAB",
+        "Proteus",
+        "LTspice",
+        "KiCad",
+        "COMSOL",
+        "Git",
+        "VS Code"
+      ]
+    },
+    {
+      "title": "Relevant Coursework",
+      "skills": [
+        "Digital Electronics",
+        "Communication Systems",
+        "Signal Processing",
+        "Embedded Systems",
+        "Microcontrollers",
+        "Antenna",
+        "Image Processing",
+        "Machine Learning",
+        "VLSI",
+        "Semiconductor"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "course": "B.Tech in ECE",
+      "institution": "Barak Valley Engineering College",
+      "year": "2022–2026",
+      "grade": "6.40 CGPA"
+    },
+    {
+      "course": "Class XII",
+      "institution": "Kayakuchi H. S. School",
+      "year": "2022",
+      "grade": "73.66 %"
+    },
+    {
+      "course": "Class X",
+      "institution": "K. B. High School",
+      "year": "2020",
+      "grade": "79.66%"
+    }
+  ]
+}
